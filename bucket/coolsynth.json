@@ -63,7 +63,8 @@
     ],
     "checkver": {
         "github": "https://github.com/tomcoolpxl/CoolSynth",
-        "regex": "/releases/tag/v([\\w.-]+)"
+        "jsonpath": "$.tag_name",
+        "regex": "v([\\w.-]+)"
     },
     "autoupdate": {
         "architecture": {
