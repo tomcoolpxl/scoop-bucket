@@ -1,5 +1,5 @@
 {
-    "version": "2.6.3",
+    "version": "2.7.0",
     "description": "Cool Again Shell: one binary with Bash 5.3 and the Unix tools built in, native on Windows",
     "homepage": "https://github.com/tomcoolpxl/cash",
     "license": {
@@ -18,8 +18,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tomcoolpxl/cash/releases/download/v2.6.3/cash-v2.6.3-x86_64-pc-windows-msvc.zip",
-            "hash": "d19ef7212277c2b94c67a9d09590fde36a8775ba4b164ec78f0fd6bfc03b6574"
+            "url": "https://github.com/tomcoolpxl/cash/releases/download/v2.7.0/cash-v2.7.0-x86_64-pc-windows-msvc.zip",
+            "hash": "765f2f010686300634e9453cf157814704f2bc2da9bf533d01f8fcaa646574c8"
         }
     },
     "bin": "cash.exe",
