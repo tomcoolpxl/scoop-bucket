@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0-rc.2",
+    "version": "1.0.0-rc.3",
     "description": "A bi-timbral, multi-engine synthesizer: virtual analog, FM, wavetable, granular, physical modelling, samples and sound chips. VST3 and CLAP plugin and standalone app.",
     "homepage": "https://github.com/tomcoolpxl/CoolSynth",
     "license": {
@@ -15,14 +15,14 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/tomcoolpxl/CoolSynth/releases/download/v1.0.0-rc.2/CoolSynth-windows-x64-standalone-v1.0.0-rc.2.zip",
-                "https://github.com/tomcoolpxl/CoolSynth/releases/download/v1.0.0-rc.2/CoolSynth-windows-x64-vst3-v1.0.0-rc.2.zip",
-                "https://github.com/tomcoolpxl/CoolSynth/releases/download/v1.0.0-rc.2/CoolSynth-windows-x64-clap-v1.0.0-rc.2.zip"
+                "https://github.com/tomcoolpxl/CoolSynth/releases/download/v1.0.0-rc.3/CoolSynth-windows-x64-standalone-v1.0.0-rc.3.zip",
+                "https://github.com/tomcoolpxl/CoolSynth/releases/download/v1.0.0-rc.3/CoolSynth-windows-x64-vst3-v1.0.0-rc.3.zip",
+                "https://github.com/tomcoolpxl/CoolSynth/releases/download/v1.0.0-rc.3/CoolSynth-windows-x64-clap-v1.0.0-rc.3.zip"
             ],
             "hash": [
-                "87e7cb1a45569380b1c302e584bca6d03caee0e367ccf6e35536529d83f54aee",
-                "a21f14aed90d1366764f508d774b2d06060ff17c948f2697c1f1cb0f7b2a2b08",
-                "dc20519d2d0b2b0649ff44173dae5d43036380c715002976dca7168b767de909"
+                "134588ec9b0306414029209af6a45ac935488c85ec8927dba15669a1ffdade48",
+                "04d8149e269e3ab90046e233c6b3a61aca04ddbcaed12708cce04ac500467f10",
+                "b89031680a03f80ea5fad411b78f48f7255fe31ca11b5bc2560837bb2dd4d030"
             ]
         }
     },
