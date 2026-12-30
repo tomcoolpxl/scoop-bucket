@@ -1,5 +1,5 @@
 {
-    "version": "1.5.2",
+    "version": "1.6.0",
     "description": "Unofficial app that shows and sets the hardware volume of Edifier MR studio monitors (MR4.5, MR3, MR5) in the notification area, over Bluetooth LE",
     "homepage": "https://github.com/tomcoolpxl/edifier-mr-volume",
     "license": {
@@ -12,12 +12,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tomcoolpxl/edifier-mr-volume/releases/download/v1.5.2/edifier-mr-volume-v1.5.2-win-x64.zip",
-            "hash": "dfb11efaf3488c37a17bab4bc207e9f5fb5519578348a9fb623afcf541e36110"
+            "url": "https://github.com/tomcoolpxl/edifier-mr-volume/releases/download/v1.6.0/edifier-mr-volume-v1.6.0-win-x64.zip",
+            "hash": "42f95c254262a1cd74b975fb2de9317224b4308b99d7f6f08075e893d1ce8ad5"
         },
         "arm64": {
-            "url": "https://github.com/tomcoolpxl/edifier-mr-volume/releases/download/v1.5.2/edifier-mr-volume-v1.5.2-win-arm64.zip",
-            "hash": "f06b451cd2fdc765f7e1368b38a86ba4b81ed7c196258155c6cb4af205996a72"
+            "url": "https://github.com/tomcoolpxl/edifier-mr-volume/releases/download/v1.6.0/edifier-mr-volume-v1.6.0-win-arm64.zip",
+            "hash": "f46a5af4173af79b503bf0929f8732438bbc632834273a98a0aaa3f5367171ad"
         }
     },
     "shortcuts": [
